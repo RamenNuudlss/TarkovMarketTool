@@ -1,0 +1,6 @@
+.env
+*.key
+config.json
+__pycache__/
+build/
+dist/
